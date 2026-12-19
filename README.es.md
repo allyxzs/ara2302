@@ -14,7 +14,9 @@ Arcos antiguos de piedra; vanos industriales de hierro; cruces modernos sostenid
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2302/actions).
 

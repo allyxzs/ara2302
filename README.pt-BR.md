@@ -14,7 +14,9 @@ Arcos de pedra antigos; vãos industriais de ferro; travessias modernas sustenta
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2302/actions).
 
